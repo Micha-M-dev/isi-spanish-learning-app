@@ -1,0 +1,8 @@
+{
+  "build": 4,
+  "version": "1.3.0",
+  "notes": "Ab jetzt meldet die App neue Versionen selbst und installiert sie auf Knopfdruck.",
+  "apk": "https://raw.githubusercontent.com/Micha-M-dev/isi-spanish-learning-app/main/isi-spanish-learning-1.3.0-4.apk",
+  "sha256": "832d9577fb71c374e0b3a5c6d3798f98a4502f1b62c34e1816373884972d2d0d",
+  "bytes": 48922409
+}
