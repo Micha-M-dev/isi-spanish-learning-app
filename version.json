@@ -1,8 +1,8 @@
 {
-  "build": 4,
-  "version": "1.3.0",
-  "notes": "Ab jetzt meldet die App neue Versionen selbst und installiert sie auf Knopfdruck.",
-  "apk": "https://raw.githubusercontent.com/Micha-M-dev/isi-spanish-learning-app/main/isi-spanish-learning-1.3.0-4.apk",
-  "sha256": "832d9577fb71c374e0b3a5c6d3798f98a4502f1b62c34e1816373884972d2d0d",
-  "bytes": 48922409
+  "build": 5,
+  "version": "1.4.0",
+  "notes": "Der störende Stimmen-Hinweis ist weg. Du startest mit einer Überraschungskatze, und Frau Mau, Fio, Bing und Mia warten hinter Prüfungen auf dich.",
+  "apk": "https://raw.githubusercontent.com/Micha-M-dev/isi-spanish-learning-app/main/isi-spanish-learning-1.4.0-5.apk",
+  "sha256": "2eec04605c248e0dae1f707023d44d25a162c2ab8614b2b3464f3cf21f510721",
+  "bytes": 49020713
 }
