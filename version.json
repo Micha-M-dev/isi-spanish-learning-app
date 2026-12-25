@@ -1,8 +1,8 @@
 {
-  "build": 5,
-  "version": "1.4.0",
-  "notes": "Der störende Stimmen-Hinweis ist weg. Du startest mit einer Überraschungskatze, und Frau Mau, Fio, Bing und Mia warten hinter Prüfungen auf dich.",
-  "apk": "https://raw.githubusercontent.com/Micha-M-dev/isi-spanish-learning-app/main/isi-spanish-learning-1.4.0-5.apk",
-  "sha256": "2eec04605c248e0dae1f707023d44d25a162c2ab8614b2b3464f3cf21f510721",
-  "bytes": 49020713
+  "build": 6,
+  "version": "1.5.0",
+  "notes": "Euer Katzenhaus ist komplett neu in 3D: sechs Häuser mit Garten, 111 Möbel und Spielsachen zum freien Hinstellen, Geschenkpakete und am Ende die spanische Finca für alle Katzen. Alte Möbel kommen als Wolle zurück.",
+  "apk": "https://raw.githubusercontent.com/Micha-M-dev/isi-spanish-learning-app/main/isi-spanish-learning-1.5.0-6.apk",
+  "sha256": "ad9252881840ac0ea959307df987ce54f39b616e5a2b3dfda21935306e047622",
+  "bytes": 57031680
 }
